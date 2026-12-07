@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# studio — one-command video renders. Usage: studio render <project-dir> [...]
+exec python3 "$(dirname "$(readlink -f "$0")")/../studio.py" "$@"
