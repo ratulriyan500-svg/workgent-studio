@@ -1,0 +1,105 @@
+{
+ "note": "Reusable studio assets — rendered once, reused forever. Verify with: studio assets --verify",
+ "files": {
+  "grid/grid-loop.mp4": {
+   "sha256": "00b9488f3e9a6f1c16c329f43b8de6d38a9f33c356bbf6a779cce236a20aa1f2",
+   "bytes": 120254
+  },
+  "grid/world-build.mp4": {
+   "sha256": "932de1ed4ce2bd72d23391e524d5e81251f085809b35bbcb7b9a2ba1b6cc802e",
+   "bytes": 167724
+  },
+  "sfx/sfx-cash.wav": {
+   "sha256": "995a7cae2ad64832e689c286eaa4826e517d1899270f78a22fc39176be545cb9",
+   "bytes": 150018
+  },
+  "sfx/sfx-ding.wav": {
+   "sha256": "3744f9c9c4458bb9f2128df192eedaa227f90ed2fb6d3a880c39be5b51062536",
+   "bytes": 176478
+  },
+  "sfx/sfx-ping.wav": {
+   "sha256": "a1c90579c10df78453d613b7881918732b3881c63c25a79d42a3fcd262119ce3",
+   "bytes": 52998
+  },
+  "sfx/sfx-thud.wav": {
+   "sha256": "e396b4c9754d0eec022051988046322480913047f5f656266a187c26a36f2182",
+   "bytes": 26538
+  },
+  "sfx/sfx-whoosh.wav": {
+   "sha256": "a36bab03fe06c374b7f39e047dfe1d216a0685aad37e5709d7fc4dfbcbd46b13",
+   "bytes": 105918
+  },
+  "brand/burst-bubble.png": {
+   "sha256": "079d90c92e952a2c8993940cd6800af7e7eb82fcfc0e719fa9acef0f61b2baf9",
+   "bytes": 3493
+  },
+  "brand/card-demo.png": {
+   "sha256": "1888313abb1f99717f2394f19ce0b23a2d21ae9bf5ea7ccdd2384321ca4760e1",
+   "bytes": 5288
+  },
+  "brand/cta-btn.png": {
+   "sha256": "c0bf55dc7c34a0b6115238c57d41417a8d115e16ae057ab703d347235eb360d9",
+   "bytes": 1557
+  },
+  "brand/ep.png": {
+   "sha256": "7bf5bf8093b7b1efa89f4fda52edcb4d99e5a01f01f320ef12c26f125b2b60cc",
+   "bytes": 7314
+  },
+  "brand/glow.png": {
+   "sha256": "bc45dc37b39984caf700d4bb831ae2a636cc722848aca1f90065d35388c076e9",
+   "bytes": 350040
+  },
+  "brand/hook-bubble.png": {
+   "sha256": "02eaf3b28a799b0c2a77233b6104cc8a56aea7702a1c614cf1e7e18fae32094c",
+   "bytes": 9244
+  },
+  "brand/logo.png": {
+   "sha256": "094bbfbe7f2602a3eb53c9394c832fbd998135d9a8c7bcf7115494d1c5113dfc",
+   "bytes": 17642
+  },
+  "brand/scrim.png": {
+   "sha256": "c078b6c5d250ff0d2e84c40842d1b2b7dfe9641ddfadf8a19afaa92dc240b660",
+   "bytes": 5065
+  },
+  "brand/shadow.png": {
+   "sha256": "25f66349d0e8feda8420caaa1fce22705b1f88ad4ca5e823daf3973457a97263",
+   "bytes": 7501
+  },
+  "brand/spark.png": {
+   "sha256": "81fb0326ed30e0bc9a3836623cb59440f1020bb440d20d9fa5f521b78b36ca51",
+   "bytes": 2834
+  },
+  "vendor/gsap.min.js": {
+   "sha256": "96c01b81f44a3290e2b4532f55e2c9534b2adc43273a19f3756b2cb41f0fd0b6",
+   "bytes": 72435
+  },
+  "brand/particles-far.png": {
+   "sha256": "879217afb1f109bdb8b33b5ae8bedc61c74b6da3bea2c059d4657138f649004a",
+   "bytes": 12277
+  },
+  "brand/particles-near.png": {
+   "sha256": "6d3a2ef59bb9fa44b8cbaa02cf0870ea02d2e51a97b7b652f926b3dd1b9ba688",
+   "bytes": 15362
+  },
+  "grade/workgent.cube": {
+   "sha256": "0ecd7cce6382507adc70aea759eb51bdcd6c7b756cd9b9abdf04fa0cf42c5a63",
+   "bytes": 884905
+  },
+  "grid/grid-loop-particles.mp4": {
+   "sha256": "5cbb2463af662a321a099cf8f3a221ed6270fb604386f8b88bef036005ce687e",
+   "bytes": 321567
+  },
+  "brand/curtain-panel.png": {
+   "sha256": "131dcf37fef948b7e72133c2ab1347ae2d432c5b2c36f9af2fad046d8df076e0",
+   "bytes": 10423
+  },
+  "brand/flash-gold.png": {
+   "sha256": "5827229edfd71ad132390ab05b4adabcb9d8f7ca1765cc55ef695f1f719e18de",
+   "bytes": 10410
+  },
+  "grade/workgent16.cube": {
+   "sha256": "4fd2abd911c610f214ee8709fa786dc92e7fe89072a39d74759eb14a15687caf",
+   "bytes": 110761
+  }
+ }
+}
