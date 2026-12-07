@@ -1,0 +1,59 @@
+{
+ "transitions": [
+  {
+   "boundary": "1-2",
+   "type": "dip",
+   "duration": 0.5,
+   "why": "Dip to black hits the exact stillness beat required before delivering the absolution line, mirroring the psychological shift from stress to relief.",
+   "lesson": ""
+  },
+  {
+   "boundary": "2-3",
+   "type": "cut",
+   "duration": 0.4,
+   "why": "Hard cut brings the viewer instantly out of the quiet absolution and directly into the harsh reality of the split world comparison.",
+   "lesson": ""
+  },
+  {
+   "boundary": "3-4",
+   "type": "zoom",
+   "duration": 0.5,
+   "why": "Punch-cut zoom scales straight into the full PAGE frame to emphasize the overwhelming stack of unanswered comments.",
+   "lesson": ""
+  },
+  {
+   "boundary": "4-5",
+   "type": "cut",
+   "duration": 0.4,
+   "why": "Hard cut from the messy page straight to the clean, scrolling website creates an immediate, visceral contrast.",
+   "lesson": ""
+  },
+  {
+   "boundary": "5-6",
+   "type": "cut",
+   "duration": 0.4,
+   "why": "Clean cut transitions the live website demo directly into the physical proof of the SAFAR-specific card and reviews.",
+   "lesson": ""
+  },
+  {
+   "boundary": "6-7",
+   "type": "curtain",
+   "duration": 0.6,
+   "why": "Deep-green panel with a gold edge sweeps smoothly into the staged end card to cleanly frame the final call to action.",
+   "lesson": ""
+  }
+ ],
+ "ramps": [
+  {
+   "clip": "flow",
+   "window": [
+    3.8,
+    5.3
+   ],
+   "factor": 0.6,
+   "why": "Slowing down the shop owner's physical exhaustion gesture right as the inbox pile peaks reinforces the emotional weight of the hook.",
+   "lesson": ""
+  }
+ ],
+ "lesson_applications": []
+}
