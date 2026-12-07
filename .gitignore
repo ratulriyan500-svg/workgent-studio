@@ -1,0 +1,21 @@
+# WorkGent Autonomous Video Editing Studio — repo hygiene
+# (Binaries are committed intentionally where listed below; these are
+# machine-generated or private and must never be pushed.)
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+vendor/hyperframes/node_modules/
+vendor/hyperframes/.tmp/
+.tmp/
+.dry-run-work/
+out/
+.cache/
+test-render/
+directed/
+projects/m2-e2e/
+projects/m3-e2e/
+projects/m4-retime-probe/
+projects/m4-retime-baseline/
+projects/batch-*/
+batches/
